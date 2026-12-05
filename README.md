@@ -3,7 +3,7 @@
 <h3 align="center">Cyber Threat Intelligence & Brand Monitoring Intern | SOC & Security Researcher</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&center=true&vCenter=true&width=640&color=06B6D4&lines=Ransomware+Intelligence+%26+Adversary+Tracking;Brand+Protection+%26+Phishing+Infrastructure;STIX+2.1+%7C+MITRE+ATT%26CK+%7C+Python+Automation;TryHackMe+Top+8%25+%7C+Zoho+Hall+of+Fame" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&center=true&vCenter=true&width=640&color=06B6D4&lines=Ransomware+Intelligence+%26+Adversary+Tracking;Brand+Protection+%26+Phishing+Infrastructure;STIX+2.1+%7C+MITRE+ATT%26CK+%7C+Python+Automation;TryHackMe+Top+8%25+%7C" alt="Typing SVG" />
 </p>
 
 <p align="center">
